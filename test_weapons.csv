@@ -1,0 +1,6 @@
+weapon_id,weapon_name,weapon_type,range_km,weight_kg,manufacturer,origin_country,storage_location,year_estimated
+W001,Missile Alpha,Missile,150,500.5,DefenseCorp,USA,Warehouse A,2020
+W002,Rifle Bravo,Rifle,5,3.2,,Israel,Warehouse B,2019
+W003,Tank Charlie,Tank,50,45000.0,TankMaker,Russia,Warehouse C,2021
+W004,Artillery Delta,Artillery,350,8000.0,ArmsCo,China,Warehouse D,2022
+W005,Pistol Echo,Pistol,0.5,1.1,Unknown,Germany,Warehouse E,2018

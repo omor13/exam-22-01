@@ -1,0 +1,10 @@
+docker build -t weapons-api:latest .
+
+kubectl apply -f k8s/mysql-service.yaml
+kubectl apply -f k8s/mysql-statefulset.yaml
+
+kubectl apply -f k8s/api-deployment.yaml
+kubectl apply -f k8s/api-service.yaml
+
+kubectl get pods
+kubectl get services
